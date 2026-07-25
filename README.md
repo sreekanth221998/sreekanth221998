@@ -26,7 +26,7 @@ Final-year PhD student at **Friedrich-Schiller University Jena**, advised by **D
 
 ## Research & Projects
 
-- **[ChemFuse](https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15006406/v1)** — Contrastive-learning framework that aligns fragmented chemical modalities in a shared embedding space, spanning polymers, molecules, and MOFs (PSMILES, BigSMILES, SMILES, names, spectra, MOFid, pXRD, crystal structures). *Manuscript, 2026.*
+- **[ChemFuse](https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15006406/v1)** — Contrastive-learning framework that aligns fragmented chemical modalities in a shared embedding space, spanning polymers, molecules, and MOFs (PSMILES, BigSMILES, SMILES, names, spectra, MOFid, pXRD, crystal structures). *Chemrxiv, 2026.*
 - **[PolyBind](https://github.com/lamalab-org/PolyBind)** — Contrastive representation alignment unifying PSMILES, BigSMILES, and polymer names; improves downstream prediction over ECFP and PolyBERT baselines. *NeurIPS 2025 — AI for Accelerated Materials Design.*
 - **[PolyMetriX](https://github.com/lamalab-org/PolyMetriX)** — Open-source Python library for polymer-informatics workflows: a modular, scikit-learn-compatible API with RDKit feature generation, automated backbone/side-chain decomposition, and Tg benchmarks. *npj Computational Materials, 2025.*
 - **[ChemBench](https://github.com/lamalab-org/chembench)** — Chemistry-specific benchmark for evaluating large language models; contributed and reviewed technical and polymer-chemistry tasks. *Nature Chemistry, 2025.*
